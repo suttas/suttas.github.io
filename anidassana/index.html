@@ -8,19 +8,25 @@
 <style>
 :root {
   color-scheme: light dark;
-  --primary-color: #007575;
+  --primary-color: #005959;
+  --text-color: #111;
+  --bg-color: #fff;
   --seperator-color: black;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-  --primary-color: #00C2C2;
+  --primary-color: #00CCCC;
+  --text-color: #e6e6e6;
+  --bg-color: #121212;
   --seperator-color: white;
   }
 }
 a[href], a[href]:hover { color: var(--primary-color); text-decoration: none; }
 a[href]:hover { text-decoration: underline; }
 sup > a:hover { text-decoration: none; }
-body { 
+body {
+	color: var(--text-color);
+	background-color: var(--bg-color);
 	line-height: 1.4em;  
 	font-family: 'source serif 4', 'source serif pro', serif;
 	font-size: 1em;  
